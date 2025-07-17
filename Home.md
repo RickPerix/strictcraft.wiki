@@ -6,15 +6,6 @@ StrictCraft is a lightweight, elegant plugin designed to lock down creative mode
 
 ---
 
-## 📚 Contents
-
-- [✨ Features](#features)
-- [💡 Why Use StrictCraft](#why-use-strictcraft)
-- [✅ Compatibility](#tested--supported)
-- [📄 License & Support](#license--support)
-
----
-
 ## ✨ Features
 
 - 🔐 Block Creative mode by command or forced switch  
