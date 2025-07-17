@@ -29,3 +29,18 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+---
+
+## 🔗 License File on GitHub
+
+You can find the full license file in the project repository:  
+[View LICENSE.md](https://github.com/RickPerix/strictcraft/blob/main/LICENSE)
+
+---
+
+## 🤝 Open Source Spirit
+
+StrictCraft is meant to be shared, improved, and enjoyed.  
+Feel free to fork, contribute, or build upon it — just remember to keep the license intact and respect the original author: **RickPerix** 🛠
+
+Simple license. Strong freedom.
