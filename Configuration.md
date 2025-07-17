@@ -10,7 +10,7 @@ No clutter, just what you need to control your server’s integrity.
 /plugins/StrictCraft/config.yml
 
 This file is created automatically the first time the server runs with the plugin.  
-You can edit it with any text editor — like Notepad++, VS Code or even nano.
+You can edit it with any text editor like Notepad++, VS Code or even nano.
 
 ---
 
@@ -72,7 +72,7 @@ command-blocks:
 ## 🧘 Minimal by Design
 
 StrictCraft avoids bloated configs and obscure flags.  
-Every setting matters — clean, precise, purposeful.
+Every setting matters clean, precise, purposeful.
 
 ---
 
