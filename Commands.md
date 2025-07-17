@@ -8,7 +8,7 @@ StrictCraft provides simple administrative commands to help you control gameplay
 
 | Command                | Description                                              | Permission           |
 |------------------------|----------------------------------------------------------|-----------------------|
-| `/strictcraft reload` | Reloads the plugin’s config without restarting the server | `strictcraft.admin`   |
+| `/strictcraftreload` | Reloads the plugin’s config without restarting the server | `strictcraft.reload`   |
 
 All commands are designed to be lightweight and responsive.
 
@@ -16,12 +16,12 @@ All commands are designed to be lightweight and responsive.
 
 ## 🔐 Permissions
 
-To use any commands, a player must have the `strictcraft.admin` permission node.  
+To use any commands, a player must have the `strictcraft.reload` permission node.  
 Use a permissions plugin such as **LuckPerms** to assign roles.
 
 Example with LuckPerms:
 
-/lp user RickPerix permission set strictcraft.admin true
+/lp user RickPerix permission set strictcraft.reload true
 
 ---
 
@@ -36,7 +36,7 @@ If a player attempts a blocked action, they’ll receive a concise warning messa
 
 Want to reload after changing `config.yml`?
 
-/strictcraft reload
+/strictcraftreload
 
 ---
 
