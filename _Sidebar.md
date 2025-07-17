@@ -5,3 +5,4 @@
 - [🛠 Configuration](Configuration)
 - [🎮 Commands](Commands)
 - [📄 License](License)
+---
