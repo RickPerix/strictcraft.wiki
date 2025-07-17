@@ -2,7 +2,7 @@
 
 **Secure your world. Preserve your gameplay. Rule your server.**
 
-StrictCraft is a lightweight, elegant plugin designed to lock down creative mode access, block dangerous commands, and enforce fair survival gameplay — all without the clutter.
+StrictCraft is a lightweight, elegant plugin designed to lock down creative mode access, block dangerous commands, and enforce fair survival gameplay all without the clutter.
 
 ---
 
