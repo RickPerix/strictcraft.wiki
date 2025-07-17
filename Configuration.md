@@ -33,6 +33,8 @@ check-interval: 40
 | `disable-commands` | Commands that will be completely blocked by the plugin       |
 | `check-interval`   | Time in seconds between survival enforcement checks          |
 
+---
+
 ## 💡 Tips
 
 - Add or remove commands freely under `disable-commands`  
