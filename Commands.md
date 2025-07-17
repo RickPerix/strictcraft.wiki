@@ -9,7 +9,6 @@ StrictCraft provides simple administrative commands to help you control gameplay
 | Command                | Description                                              | Permission           |
 |------------------------|----------------------------------------------------------|-----------------------|
 | `/strictcraft reload` | Reloads the plugin’s config without restarting the server | `strictcraft.admin`   |
-| `/strictcraft status` | Displays current enforcement settings and plugin version  | `strictcraft.admin`   |
 
 All commands are designed to be lightweight and responsive.
 
@@ -29,7 +28,7 @@ Example with LuckPerms:
 ## 💬 In-Game Feedback
 
 StrictCraft sends quiet status messages when enforcing survival mode or blocking commands.  
-If a player attempts a blocked action, they’ll receive a concise warning message (planned for future customization).
+If a player attempts a blocked action, they’ll receive a concise warning message.
 
 ---
 
@@ -39,16 +38,12 @@ Want to reload after changing `config.yml`?
 
 /strictcraft reload
 
-Need to verify settings mid-game?
-
-/strictcraft status
-
 ---
 
 ## 🚀 Designed for Admins
 
 StrictCraft isn’t overloaded with commands.  
-Just the essentials — fast, predictable and built for control.
+Just the essentials fast, predictable and built for control.
 
 ---
 
