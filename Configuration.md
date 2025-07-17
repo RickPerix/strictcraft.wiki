@@ -17,33 +17,55 @@ You can edit it with any text editor — like Notepad++, VS Code or even nano.
 ## 🔧 Available Settings
 
 ```yaml
-enforce-survival: true
-block-creative: true
-disable-commands:
-  - give
-  - enchant
-  - gamemode
-check-interval: 40
+strictcraft:
+  enabled: true
+  excluded-players:
+    - "ExampleUser"
+
+blocked-commands:
+  list:
+    - "/gmc"
+    - "/gm 1"
+    - "/gm c"
+    - "/gamemode creative"
+    - "/gamemode c"
+    - "/gamemode 1"
+    - "/creative"
+    - "/build"
+    - "/instantbuild"
+    - "/fly creative"
+    - "/creativefly"
+    - "/give"
+    - "/minecraft:give"
+    - "/enchant"
+    - "/effect"
+    - "/minecraft:enchant"
+    - "/minecraft:effect"
+    - "/item"
+    - "/minecraft:item"
+
+gamemode-enforcement:
+  check-interval: 40
+
+command-blocks:
+  block-usage: true
 ```
 
-| Setting            | Description                                                  |
-|--------------------|--------------------------------------------------------------|
-| `enforce-survival` | Forces all players into Survival mode periodically           |
-| `block-creative`   | Prevents switching to Creative mode via command or manually  |
-| `disable-commands` | Commands that will be completely blocked by the plugin       |
-| `check-interval`   | Time in seconds between survival enforcement checks          |
+| Setting                      | Description                                                                 |
+|------------------------------|-----------------------------------------------------------------------------|
+| `strictcraft.enabled`        | Toggles whether StrictCraft is active globally                              |
+| `excluded-players`           | List of players exempt from all protections                                 |
+| `blocked-commands.list`      | Commands blocked from use (case-insensitive prefix match)                   |
+| `gamemode-enforcement.check-interval` | Time in ticks (20 ticks = 1 second) between Survival mode enforcement |
+| `command-blocks.block-usage` | Whether command blocks can be placed or interacted with                     |
 
 ---
 
-## 💡 Tips
+## 🔍 Notes
 
-- Add or remove commands freely under `disable-commands`  
-- Set `check-interval` lower (like `30`) for more frequent enforcement  
-- After modifying the file, apply changes using:
-
-/strictcraft reload
-
-You can also restart your server for good measure.
+- `check-interval: 40` means checks happen every **2 seconds**
+- Use `/strictcraft reload` to apply changes after editing the config file
+- `excluded-players` bypass all command, gamemode, and block protections
 
 ---
 
