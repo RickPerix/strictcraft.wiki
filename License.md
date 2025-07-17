@@ -41,7 +41,7 @@ You can find the full license file in the project repository:
 ## 🤝 Open Source Spirit
 
 StrictCraft is meant to be shared, improved, and enjoyed.  
-Feel free to fork, contribute, or build upon it — just remember to keep the license intact and respect the original author: **RickPerix** 🛠
+Feel free to fork, contribute, or build upon it just remember to keep the license intact and respect the original author: **RickPerix** 🛠
 
 ---
 
