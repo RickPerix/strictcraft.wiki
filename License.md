@@ -6,7 +6,6 @@ StrictCraft is released under the **MIT License**, a permissive and open-source 
 
 ## 📜 License Terms
 
-```text
 MIT License
 
 Copyright (c) 2025 RickPerix
