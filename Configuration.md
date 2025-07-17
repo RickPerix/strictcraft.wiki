@@ -23,7 +23,8 @@ disable-commands:
   - give
   - enchant
   - gamemode
-check-interval: 60
+check-interval: 40
+yaml```
 
 | Setting            | Description                                                  |
 |--------------------|--------------------------------------------------------------|
@@ -48,5 +49,7 @@ You can also restart your server for good measure.
 
 StrictCraft avoids bloated configs and obscure flags.  
 Every setting matters — clean, precise, purposeful.
+
+---
 
 Simple YAML. Serious protection.
