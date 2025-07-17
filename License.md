@@ -6,6 +6,7 @@ StrictCraft is released under the **MIT License**, a permissive and open-source 
 
 ## 📜 License Terms
 
+```yaml
 MIT License
 
 Copyright (c) 2025 RickPerix
@@ -27,6 +28,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+```
 
 ---
 
