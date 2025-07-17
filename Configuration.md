@@ -16,7 +16,6 @@ You can edit it with any text editor — like Notepad++, VS Code or even nano.
 
 ## 🔧 Available Settings
 
-```yaml
 enforce-survival: true
 block-creative: true
 disable-commands:
@@ -24,7 +23,6 @@ disable-commands:
   - enchant
   - gamemode
 check-interval: 40
-yaml```
 
 | Setting            | Description                                                  |
 |--------------------|--------------------------------------------------------------|
