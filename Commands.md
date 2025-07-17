@@ -53,10 +53,3 @@ Just the essentials — fast, predictable and built for control.
 ---
 
 Minimal commands. Maximum protection.
-
-
-
-
-
-
-
