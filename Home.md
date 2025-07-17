@@ -49,4 +49,5 @@ Questions or issues? Reach out on Discord: `https://discord.gg/b4MFEa7tkP`
 ---
 
 Crafted with care by **RickPerix** 🛠  
-_Enjoy StrictCraft — Simple. Strong. Strict._
+
+Enjoy StrictCraft! **Simple. Strong. Strict.**
