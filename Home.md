@@ -19,7 +19,7 @@ StrictCraft is a lightweight, elegant plugin designed to lock down creative mode
 
 ## 💡 Why Use StrictCraft?
 
-Because vanilla ops aren’t enough. StrictCraft doesn’t try to be flashy — it guards your server’s integrity. Every feature is lean, purposeful, and built for administrators who like their gameplay pure and their tools precise.
+Because vanilla ops aren’t enough. StrictCraft doesn’t try to be flashy it guards your server’s integrity. Every feature is lean, purposeful, and built for administrators who like their gameplay pure and their tools precise.
 
 ---
 
