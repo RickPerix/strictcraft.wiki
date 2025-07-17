@@ -50,6 +50,8 @@ Need to verify settings mid-game?
 StrictCraft isn’t overloaded with commands.  
 Just the essentials — fast, predictable and built for control.
 
+---
+
 Minimal commands. Maximum protection.
 
 
