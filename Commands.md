@@ -16,12 +16,14 @@ All commands are designed to be lightweight and responsive.
 
 ## 🔐 Permissions
 
-To use any commands, a player must have the `strictcraft.reload` permission node.  
+To use the reload command of the plugin, a player must have the `strictcraft.reload` permission node.  
 Use a permissions plugin such as **LuckPerms** to assign roles.
+There is also the permission `strictcraft.bypass` that allows the player to bypass all plugin restrictions.
 
 Example with LuckPerms:
 
 /lp user RickPerix permission set strictcraft.reload true
+/lp user RickPerix permission set strictcraft.bypass true
 
 ---
 
