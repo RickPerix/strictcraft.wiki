@@ -45,6 +45,7 @@ blocked-commands:
     - "/minecraft:item"
 
 gamemode-enforcement:
+  enabled: true
   check-interval: 40
 
 command-blocks:
