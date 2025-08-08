@@ -27,8 +27,8 @@ This confirms the plugin was loaded correctly.
 
 ## ☕ Requirements
 
-- Minecraft version `1.20.5+`  
-- Java `21` or newer  
+- Minecraft version `1.18+`  
+- Java `17` or newer  
 - Compatible with:  
   - 🧩 Paper  
   - 🔧 Spigot  
