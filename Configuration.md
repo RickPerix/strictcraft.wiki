@@ -136,8 +136,8 @@ messages:
 ## 🔍 Notes
 
 - Use `/strictcraftreload` to apply changes after editing the config file
-- `check-interval: 40` means checks happen every **2 seconds**
 - `excluded-players` bypass all command, gamemode, and block protections
+- `check-interval: 40` means checks happen every **2 seconds**
 
 ---
 
