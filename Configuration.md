@@ -1,6 +1,6 @@
 # 🛠 Configuration
 
-StrictCraft uses a simple and clean `config.yml` file located in the plugin folder.  
+StrictCraft uses a simple and clean `config.yml` file located in the plugin folder.
 No clutter, just what you need to control your server’s integrity.
 
 ---
@@ -9,7 +9,7 @@ No clutter, just what you need to control your server’s integrity.
 
 /plugins/StrictCraft/config.yml
 
-This file is created automatically the first time the server runs with the plugin.  
+This file is created automatically the first time the server runs with the plugin.
 You can edit it with any text editor like Notepad++, VS Code or even nano.
 
 ---
@@ -143,7 +143,7 @@ messages:
 
 ## 🧘 Minimal by Design
 
-StrictCraft avoids bloated configs and obscure flags.  
+StrictCraft avoids bloated configs and obscure flags.
 Every setting matters clean, precise, purposeful.
 
 ---
