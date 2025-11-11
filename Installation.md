@@ -1,6 +1,6 @@
 # ⚙️ Installation
 
-Getting started with StrictCraft is quick and easy.  
+Getting started with StrictCraft is quick and easy.
 Just drop the `.jar`, reload, and your server is locked down.
 
 ---
@@ -27,12 +27,12 @@ This confirms the plugin was loaded correctly.
 
 ## ☕ Requirements
 
-- Minecraft version `1.18+`  
-- Java `17` or newer  
-- Compatible with:  
-  - 🧩 Paper  
-  - 🔧 Spigot  
-  - 💡 Purpur  
+- Minecraft version `1.18+`
+- Java `17` or newer
+- Compatible with:
+  - 🧩 Paper
+  - 🔧 Spigot
+  - 💡 Purpur
   - 🌀 Bukkit
 
 ---
