@@ -17,7 +17,6 @@ Just drop the `.jar`, reload, and your server is locked down.
 After placing the file:
 
 1. Restart your server _or_ run `/reload` if supported
-
 2. Run `/plugins` and look for: StrictCraft ✅
 
 
