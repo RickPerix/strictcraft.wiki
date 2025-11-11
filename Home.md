@@ -10,13 +10,13 @@ If you're running an SMP, PvP, or hardcore survival server and want zero toleran
 
 ## ✨ Features
 
-- 🔐 Block specific gamemodes (Creative, Spectator, Adventure…) with full enforcement  
-- 🚫 Disable high-risk commands (`/give`, `/enchant`, `/item`, `/gamemode`, and more)  
-- 🎮 Enforce Survival mode with automatic checks and shortcut blocking (F3+F4)  
-- 🧱 Prevent command block placement and usage  
-- 🧩 Detect and block gamemode switches from any source, commands, plugins, console, or shortcuts  
-- 📁 Simple YAML config with clear comments and dynamic placeholders  
-- 🧰 No performance impact, no external dependencies  
+- 🔐 Block specific gamemodes (Creative, Spectator, Adventure…) with full enforcement
+- 🚫 Disable high-risk commands (`/give`, `/enchant`, `/item`, `/gamemode`, and more)
+- 🎮 Enforce Survival mode with automatic checks and shortcut blocking (F3+F4)
+- 🧱 Prevent command block placement and usage
+- 🧩 Detect and block gamemode switches from any source, commands, plugins, console, or shortcuts
+- 📁 Simple YAML config with clear comments and dynamic placeholders
+- 🧰 No performance impact, no external dependencies
 
 ---
 
@@ -30,10 +30,10 @@ Whether you're protecting a survival world, running a competitive PvP arena, or 
 
 ## ✅ Tested & Supported
 
-- 🧩 Works with Paper, Spigot, Purpur, and Bukkit  
-- 🧪 Fully tested on Minecraft `1.18+`  
-- ☕ Requires **Java 17 or higher**  
-- 🔁 Plug, reload, enforce, no restart required  
+- 🧩 Works with Paper, Spigot, Purpur, and Bukkit
+- 🧪 Fully tested on Minecraft `1.18+`
+- ☕ Requires **Java 17 or higher**
+- 🔁 Plug, reload, enforce, no restart required
 
 ---
 
@@ -47,5 +47,5 @@ Need help or want to report an issue? Reach out on Discord: `https://discord.gg/
 
 Crafted with care by **RickPerix** 🛠
 
-Enjoy StrictCraft!  
+Enjoy StrictCraft!   
 **Simple. Strong. Strict.**
