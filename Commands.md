@@ -16,7 +16,7 @@ All commands are designed to be lightweight and responsive.
 
 ## 🔐 Permissions
 
-To use the reload command of the plugin, a player must have the `strictcraft.reload` permission node.  
+To use the reload command of the plugin, a player must have the `strictcraft.reload` permission node.
 Use a permissions plugin such as **LuckPerms** to assign roles. There is also the permission `strictcraft.bypass` that allows the player to bypass all plugin restrictions; this permission should only be assigned to trusted users such as staff or administrators, as it grants immunity from command blocking, gamemode enforcement, and any other protections enforced by StrictCraft.
 
 Example with LuckPerms:
@@ -29,7 +29,7 @@ Example with LuckPerms:
 
 ## 💬 In-Game Feedback
 
-StrictCraft sends quiet status messages when enforcing survival mode or blocking commands.  
+StrictCraft sends quiet status messages when enforcing survival mode or blocking commands.
 If a player attempts a blocked action, they’ll receive a concise warning message.
 
 ---
@@ -44,7 +44,7 @@ Want to reload after changing `config.yml`?
 
 ## 🚀 Designed for Admins
 
-StrictCraft isn’t overloaded with commands.  
+StrictCraft isn’t overloaded with commands.
 Just the essentials fast, predictable and built for control.
 
 ---
