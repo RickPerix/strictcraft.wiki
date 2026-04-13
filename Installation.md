@@ -29,10 +29,14 @@ This confirms the plugin was loaded correctly.
 - Minecraft version `1.18+`
 - Java `17` or newer
 - Compatible with:
-  - 🧩 Paper
-  - 🔧 Spigot
-  - 💡 Purpur
-  - 🌀 Bukkit
+  - 📃 Paper
+  - 🚰 Spigot
+  - 🧊 Purpur
+  - 🪣 Bukkit
+  - 🍃 Folia
+  - ➰ BugeeCord
+  - 💨 Velocity
+  - 🌊 Waterfall
 
 ---
 
