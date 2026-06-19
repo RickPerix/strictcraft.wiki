@@ -34,9 +34,6 @@ This confirms the plugin was loaded correctly.
   - 🧊 Purpur
   - 🪣 Bukkit
   - 🍃 Folia
-  - ➰ BugeeCord
-  - 💨 Velocity
-  - 🌊 Waterfall
 
 ---
 
