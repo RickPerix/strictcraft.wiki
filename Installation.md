@@ -6,7 +6,7 @@ Getting started with StrictCraft is quick and easy. Install the plugin, restart 
 
 ## Download
 
-- Download the latest release from [[Modrinth](https://modrinth.com/plugin/strictcraft)](https://modrinth.com/plugin/strictcraft).
+- Download the latest release from [Modrinth](https://modrinth.com/plugin/strictcraft).
 - Place the `.jar` file inside your server's `/plugins` directory.
 
 ---
