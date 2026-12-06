@@ -1,15 +1,15 @@
-# 📄 License
+# License
 
-StrictCraft is released under the **MIT License**, a permissive and open-source license designed to give developers freedom while preserving credit and clarity.
+StrictCraft is released under the **MIT License**, a permissive open-source license that allows developers to use, modify, and distribute the software while preserving the original copyright notice and license terms.
 
 ---
 
-## 📜 License Terms
+## License Terms
 
 ```text
 MIT License
 
-Copyright (c) 2025-2026 RickPerix
+Copyright (c) 2025-2027 RickPerix
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -29,20 +29,21 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
----
-
-## 🔗 License File on GitHub
-
-You can find the full license file in the project repository: 
-[View LICENSE.md](https://github.com/RickPerix/strictcraft/blob/main/LICENSE)
 
 ---
 
-## 🤝 Open Source Spirit
+## License File on GitHub
 
-StrictCraft is meant to be shared, improved, and enjoyed.
-Feel free to fork, contribute, or build upon it just remember to keep the license intact and respect the original author: **RickPerix** 🛠
+You can find the full license in the project repository:
+
+[View LICENSE](https://github.com/RickPerix/strictcraft/blob/main/LICENSE)
 
 ---
 
-Simple license. Strong freedom.
+## Open Source
+
+StrictCraft is open source and can be forked, modified, and shared in accordance with the MIT License.
+
+When redistributing the software or substantial portions of it, make sure to retain the original copyright and license notices.
+
+**Simple license. Strong freedom.**
