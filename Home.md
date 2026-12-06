@@ -1,51 +1,54 @@
-# 🔒 StrictCraft
+# StrictCraft
 
 **Secure your world. Preserve your gameplay. Rule your server.**
 
-StrictCraft is a lightweight, elegant plugin designed to lock down gamemode access, block dangerous commands, and enforce fair survival gameplay, all without the clutter.
+StrictCraft is a lightweight plugin designed to restrict gamemode access, block potentially dangerous commands, and enforce fair Survival gameplay without unnecessary complexity.
 
-If you're running an SMP, PvP, or hardcore survival server and want zero tolerance for cheaters and abuse, this is your firewall in a jar.
-
----
-
-## ✨ Features
-
-- 🔐 Block specific gamemodes (Creative, Spectator, Adventure…) with full enforcement
-- 🚫 Disable high-risk commands (`/give`, `/enchant`, `/item`, `/gamemode`, and more)
-- 🎮 Enforce Survival mode with automatic checks and shortcut blocking (F3+F4)
-- 🧱 Prevent command block placement and usage
-- 🧩 Detect and block gamemode switches from any source, commands, plugins, console, or shortcuts
-- 📁 Simple YAML config with clear comments and dynamic placeholders
-- 🧰 No performance impact, no external dependencies
+Whether you're running an SMP, PvP, or hardcore survival server, StrictCraft helps prevent cheating, command abuse, and unauthorized gameplay modifications.
 
 ---
 
-## 💡 Why use StrictCraft?
+## Features
 
-Because vanilla ops aren’t enough. StrictCraft doesn’t try to be flashy, it quietly guards your server’s integrity. Every feature is lean, purposeful, and built for administrators who like their gameplay pure and their tools precise.
-
-Whether you're protecting a survival world, running a competitive PvP arena, or hosting a community SMP, StrictCraft ensures that gamemode abuse and command exploits are no longer a threat.
-
----
-
-## ✅ Tested & Supported
-
-- 🧩 Works with Paper, Spigot, Purpur, Bukkit, Folia
-- 🧪 Fully tested on Minecraft `1.18+`
-- ☕ Requires **Java 17 or higher**
-- 🔁 Plug, reload, enforce, no restart required
+- Block specific gamemodes (Creative, Spectator, Adventure, etc.) with comprehensive enforcement.
+- Disable potentially dangerous commands (`/give`, `/enchant`, `/item`, `/gamemode`, and more).
+- Enforce Survival mode through automatic checks and shortcut blocking (F3+F4).
+- Prevent command block placement and usage.
+- Detect and block gamemode changes regardless of their source, including commands, plugins, console, and keyboard shortcuts.
+- Simple YAML configuration with clear comments and dynamic placeholders.
+- Lightweight design with no external dependencies.
 
 ---
 
-## 📄 License & Support
+## Why use StrictCraft?
 
-This project is released under the [MIT License](https://github.com/RickPerix/strictcraft/blob/main/LICENSE)
+Vanilla server permissions aren't always enough. StrictCraft provides an additional layer of protection for your server, quietly enforcing your rules without unnecessary overhead.
 
-Need help or want to report an issue? Reach out on Discord: `https://discord.gg/b4MFEa7tkP`
+Every feature is designed with a specific purpose: maintaining fair gameplay, preventing abuse, and giving administrators precise control over their servers.
+
+Whether you're protecting a Survival world, managing a competitive PvP arena, or hosting a community SMP, StrictCraft helps maintain consistent gameplay and prevent unauthorized gamemode changes and command abuse.
 
 ---
 
-Crafted with care by **RickPerix** 🛠
+## Tested & Supported
 
-Enjoy StrictCraft!   
+- Compatible with Paper, Spigot, Purpur, Bukkit, and Folia.
+- Tested with Minecraft `1.18+`.
+- Requires **Java 17 or higher**.
+- Configuration changes can be applied through a plugin reload without restarting the server.
+
+---
+
+## License & Support
+
+This project is released under the [MIT License](https://github.com/RickPerix/strictcraft/blob/main/LICENSE).
+
+Need help or want to report an issue? Join the Discord server:
+
+`https://discord.gg/b4MFEa7tkP`
+
+---
+
+Crafted by **RickPerix**.
+
 **Simple. Strong. Strict.**
