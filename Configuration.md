@@ -1,11 +1,11 @@
-# 🛠 Configuration
+# Configuration
 
 StrictCraft uses a simple and clean `config.yml` file located in the plugin folder.
 No clutter, just what you need to control your server’s integrity.
 
 ---
 
-## 📁 File Location
+## File Location
 
 /plugins/StrictCraft/config.yml
 
@@ -14,7 +14,7 @@ You can edit it with any text editor like Notepad++, VS Code or even nano.
 
 ---
 
-## 🔧 Available Settings
+## Available Settings
 
 ```yaml
 # -----------------------------
@@ -133,7 +133,7 @@ messages:
 
 ---
 
-## 🔍 Notes
+## Notes
 
 - Use `/strictcraftreload` to apply changes after editing the config file
 - `excluded-players` bypass all command, gamemode, and block protections
@@ -141,7 +141,7 @@ messages:
 
 ---
 
-## 🧘 Minimal by Design
+## Minimal by Design
 
 StrictCraft avoids bloated configs and obscure flags.
 Every setting matters clean, precise, purposeful.
